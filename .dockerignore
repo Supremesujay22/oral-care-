@@ -1,0 +1,13 @@
+.env
+.envapp
+.venv
+.python
+.cache
+.git
+private
+data
+test-results
+db.sqlite3
+*.log
+dataset-page.html
+dataset-bundle.js

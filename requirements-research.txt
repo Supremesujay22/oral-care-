@@ -1,0 +1,3 @@
+# Optional local public UI translation tooling; not required by the web application.
+transformers>=4.45,<5
+sentencepiece>=0.2

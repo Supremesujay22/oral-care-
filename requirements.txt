@@ -1,0 +1,13 @@
+Django>=5.2,<5.3
+torch>=2.8
+torchvision>=0.23
+Pillow>=11
+opencv-python-headless>=4.11
+scikit-learn>=1.6
+matplotlib>=3.9
+reportlab>=4.4
+python-dotenv>=1.1
+requests>=2.32
+whitenoise>=6.8
+psycopg[binary]>=3.2
+playwright>=1.55

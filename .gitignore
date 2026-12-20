@@ -1,0 +1,16 @@
+.env
+.envapp/
+.venv/
+.python/
+__pycache__/
+*.pyc
+*.sqlite3
+private/
+data/
+artifacts/*.pt
+staticfiles/
+test-results/
+*.log
+dataset-page.html
+dataset-bundle.js
+.cache/
